@@ -22,7 +22,7 @@ export default function LoginVR() {
         localStorage.setItem("usuario", JSON.stringify(response.user));
         window.location.href = "/QRCode"; 
       } else {
-         alert("Login não realizado!");
+        alert("Login não realizado!");
         setError("Email ou senha inválidos.");
       }
     } catch (err) {
